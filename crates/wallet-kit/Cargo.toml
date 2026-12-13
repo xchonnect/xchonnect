@@ -17,22 +17,22 @@ categories = ["cryptography::cryptocurrencies"]
 
 [dependencies]
 xchonnect-core.workspace = true
-chia-protocol = "0.53"
-chia-bls = "0.53"
-chia-puzzle-types = "0.53"
-clvmr = "0.21"
-clvm-traits = "0.53"
-clvm-utils = "0.53"
-chia-sdk-driver = "0.38"
-chia-sdk-types = "0.38"
-chia-sdk-signer = "0.38"
+chia-protocol = "0.54"
+chia-bls = "0.54"
+chia-puzzle-types = "0.54"
+clvmr = "0.22"
+clvm-traits = "0.54"
+clvm-utils = "0.54"
+chia-sdk-driver = "0.39"
+chia-sdk-types = "0.39"
+chia-sdk-signer = "0.39"
 chia-puzzles = "0.20"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 hex = "0.4"
 
 [dev-dependencies]
-chia-sdk-test = "0.38"
+chia-sdk-test = "0.39"
 # The Wallet SDK's action system (`Spends::finish_with_keys`) takes an `IndexMap`: the
 # option tests build bundles exactly as Sage does.
 indexmap = "2"
